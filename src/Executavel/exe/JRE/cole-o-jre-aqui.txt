@@ -1,0 +1,2 @@
+Cole aqui o conteudo do JRE, que normalmente é encontrado em 
+"C:\Program Files\Eclipse Adoptium\jdk-[versão]\bin\java.exe"
